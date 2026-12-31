@@ -1,14 +1,11 @@
-import logo from './logo.svg';
 import './App.css';
-import React from 'react';
-import Sample from './sample.jsx';
-import Task from './Task.jsx'
+
 import {Routes,Route} from 'react-router-dom';
 import Home from './Home.jsx';
 import Users from './Users.jsx';
 import Welcome from './Welcome.jsx';
 import Userdetails from './Userdetails.jsx';
-import Usercontext from './usecontext.js'
+// import Usercontext from './usecontext.js'
 // class Basic extends React.Component{
 //   render(){
 //     return(

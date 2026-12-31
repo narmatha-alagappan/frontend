@@ -7,7 +7,7 @@ const Userdetails = () => {
     {id:2,name:"megala",email:"megala@gmail.com",age:26},
     {id:3,name:"vidhya",email:"vidhya@gmail.com",age:24}
   ]
-  const user=users.find((item)=>(item.id===Number(id)));
+  // const user=users.find((item)=>(item.id===Number(id)));
   const location=useLocation();
   return (
     <>

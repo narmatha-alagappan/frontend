@@ -1,3 +1,3 @@
-import {createContext, useContext} from 'react';
+import {createContext} from 'react';
 const usercontext=createContext();
 export default usercontext;

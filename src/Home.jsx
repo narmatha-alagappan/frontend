@@ -2,7 +2,7 @@ import { memo } from 'react';
 import {Link,useNavigate} from 'react-router-dom';
 import {useState} from 'react';
 import {useContext} from 'react';
-import Usercontext from './usecontext';
+// import Usercontext from './usecontext';
 const Home = () => {
     const[email,setEmail]=useState('');
     const navigate=useNavigate();

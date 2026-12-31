@@ -1,7 +1,7 @@
-import {useState,useEffect} from 'react';
+import {useState} from 'react';
 function Task(props){
      const[loggedIn,setIsloggedin]=useState(false);
-     const[count,setCount]=useState(0);
+   //   const[count,setCount]=useState(0);
      function toggle(){
        setIsloggedin(!loggedIn);
      }
